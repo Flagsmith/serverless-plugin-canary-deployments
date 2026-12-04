@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.3](https://github.com/Flagsmith/serverless-plugin-canary-deployments/compare/v2.0.2...v2.0.3) (2026-12-04)
+
+
+### CI
+
+* Pin GitHub Actions to commit SHAs ([#114](https://github.com/Flagsmith/serverless-plugin-canary-deployments/issues/114)) ([b4b4dbe](https://github.com/Flagsmith/serverless-plugin-canary-deployments/commit/b4b4dbe3ccde99c453aa58939952fddc9fbebd8c))
+* Publish from a protected npm environment ([#116](https://github.com/Flagsmith/serverless-plugin-canary-deployments/issues/116)) ([b5b3127](https://github.com/Flagsmith/serverless-plugin-canary-deployments/commit/b5b3127df6acd0c057b24401777ac2cb093fd4d5))
+
 ## [2.0.2](https://github.com/Flagsmith/serverless-plugin-canary-deployments/compare/v2.0.1...v2.0.2) (2026-12-01)
 
 
